@@ -1,0 +1,46 @@
+<html>
+    <head>
+    <title>Site - Curriculo ( Teste )</title>
+        <style>
+          h1 {color: #004080;}
+          #profissao {color: #32CD32;}
+          .competencias {color: #DAA520;}
+          li.destaque {color: #B22222;}
+          div > p {color: #B22222;}
+          a[target='_blank'] {color: #C71585;}
+        </style>
+    </head>
+    <body>
+        <h1>Meu nome</h1>
+        <h2 id='profissao'>Engenheiro de Software</h2>
+        <a href="https://inatel.br" target="_blank"><p>Linkedin</p></a>
+        <h3>Competências</h3>
+        <ul class='lista'>
+            <li class='destaque'>HTML</li>
+            <li>CSS</li>
+            <li>JS</li>
+        </ul>
+        <div><p>Whatshapp</p></div>
+        <div id='email' onclick='enviarEmail()'>E-mail</div>
+        <div id='msn'></div>
+        <script>
+            function enviarEmail(){
+
+                alert("seuemail@inatel.br");
+                document.getElementById( 'msn' ).innerHTML = "Seu e-mail foi enviado.";
+                document.getElementById( 'msn' ).style.color = "blue";
+
+                let lista = document.querySelector( '.lista' );
+                let novoItem = document.createElement( 'li' );
+                novoItem.textContent = "Framework";
+                lista.appendChild( novoItem );
+            }
+
+            document.getElementById( 'msn' ).addEventListener( 'click', function(){
+
+                document.getElementById('profissao').style.color = 'red';
+            });
+
+        </script>
+    </body>
+</html>
